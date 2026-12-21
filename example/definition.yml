@@ -1,0 +1,22 @@
+# A plugin's definition — dev/specs/plugins.md §3 in the Wiki.js plugin-system fork.
+# The key must be the folder name; rename both when you start your own plugin.
+key: example
+title: Example Notice
+description: Shows a short notice above every article, and logs the pages that are created.
+author: Your Name
+version: 1.0.0
+apiVersion: 1
+props:
+  message:
+    type: String
+    title: Notice
+    hint: The text shown above every article. Empty shows nothing.
+    icon: information
+    default: ''
+    order: 1
+events:
+  - page:create
+elements:
+  page:aboveArticle:
+    tag: example-notice
+    module: notice.js
