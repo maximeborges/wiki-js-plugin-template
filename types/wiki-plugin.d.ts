@@ -1,7 +1,8 @@
 /**
  * The Wiki.js plugin API, version 1 -- the server half, as `dev/specs/plugins.md` in the core states
- * it (the `plugin-system` branch of the Wiki.js fork). Matches `apiVersion: 1` in `definition.yml`. Plugins import types from here and nothing from the core: everything they
- * read comes through the context. Kept to what the spec says, so that a change of the API is a change
+ * it (the `plugin-system` branch of the Wiki.js fork); matches `apiVersion: 1` in `definition.yml`.
+ * Plugins import types from here and nothing from the core: everything they read comes through the
+ * context. Kept to what the spec says, so that a change of the API is a change
  * of this file and of each plugin's `server/plugin.ts` glue, never of its `lib/`.
  *
  * Every helper is already bound to the requester: it answers only what that reader may be told of.
