@@ -1,8 +1,8 @@
 # Wiki.js plugin template
 
-A starting point for a plugin for the [Wiki.js plugin system](https://github.com/PostTenebrasLab/wiki/tree/plugin-system)
+A starting point for a plugin for the [Wiki.js plugin system](https://github.com/maximeborges/wiki-js/tree/plugin-system)
 — a prototype, proposed upstream, of features that live outside the Wiki.js core. The plugin API is
-specified in [`dev/specs/plugins.md`](https://github.com/PostTenebrasLab/wiki/blob/plugin-system/dev/specs/plugins.md);
+specified in [`dev/specs/plugins.md`](https://github.com/maximeborges/wiki-js/blob/plugin-system/dev/specs/plugins.md);
 read it first. This template follows its version 1.
 
 It contains one example plugin, `example/`: a notice above every article, set in
@@ -28,7 +28,7 @@ Keep the logic in `lib/` and the plugin API out of it: if the API changes, only 
 ## Create a plugin
 
 1. **Use this template** on GitHub (or clone it), and add it as a remote to take its updates later:
-   `git remote add template https://github.com/PostTenebrasLab/wiki-js-plugin-template.git`.
+   `git remote add template https://github.com/maximeborges/wiki-js-plugin-template.git`.
 2. Rename `example/` to your plugin's key (lowercase letters, digits and hyphens), and set `key:` in
    its `definition.yml` to the same name. Element tags must start with `<key>-`.
 3. Write the logic in `lib/` with tests, then the hooks in `server/plugin.ts` and the elements in
