@@ -1,5 +1,13 @@
 # Wiki.js plugin template
 
+> [!WARNING]
+> **Not meant for production use.** This template targets the plugin system of
+> [our Wiki.js fork](https://github.com/maximeborges/wiki-js/tree/plugin-system), a demonstration
+> built to discuss the idea with the Wiki.js maintainers. **Official Wiki.js has no plugin system**:
+> plugins made from this template only load on that fork. Its plugin API is a prototype that may
+> change without notice, and plugins run inside the server with full access (there is no sandbox).
+> We use it for our own wiki; it is shared as an example, not as something others should depend on.
+
 A starting point for a plugin for the [Wiki.js plugin system](https://github.com/maximeborges/wiki-js/tree/plugin-system)
 — a prototype, proposed upstream, of features that live outside the Wiki.js core. The plugin API is
 specified in [`dev/specs/plugins.md`](https://github.com/maximeborges/wiki-js/blob/plugin-system/dev/specs/plugins.md);
